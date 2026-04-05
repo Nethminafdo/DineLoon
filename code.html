@@ -1,0 +1,562 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Dineloon | Where Dining Meets The Sky</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "error": "#ffb4ab",
+                        "surface-container-low": "#1c1b1c",
+                        "secondary": "#c6c6c6",
+                        "surface-variant": "#353436",
+                        "on-background": "#e5e2e3",
+                        "primary-fixed": "#ffe088",
+                        "on-error-container": "#ffdad6",
+                        "outline-variant": "#4d4635",
+                        "outline": "#99907c",
+                        "on-error": "#690005",
+                        "primary-fixed-dim": "#e9c349",
+                        "on-primary-fixed-variant": "#574500",
+                        "on-tertiary-fixed-variant": "#5c4215",
+                        "on-primary": "#3c2f00",
+                        "on-secondary": "#2f3131",
+                        "surface": "#131314",
+                        "tertiary-fixed": "#ffdeae",
+                        "surface-tint": "#e9c349",
+                        "tertiary": "#efc88f",
+                        "on-surface-variant": "#d0c5af",
+                        "primary": "#f2ca50",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "secondary-fixed": "#e2e2e2",
+                        "surface-bright": "#3a393a",
+                        "on-tertiary-fixed": "#281800",
+                        "on-secondary-container": "#b4b5b5",
+                        "surface-container-high": "#2a2a2b",
+                        "surface-container-highest": "#353436",
+                        "secondary-container": "#454747",
+                        "on-secondary-fixed-variant": "#454747",
+                        "surface-container-lowest": "#0e0e0f",
+                        "tertiary-fixed-dim": "#e7c188",
+                        "error-container": "#93000a",
+                        "surface-dim": "#131314",
+                        "inverse-surface": "#e5e2e3",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "inverse-on-surface": "#313031",
+                        "on-tertiary-container": "#5a4014",
+                        "background": "#131314",
+                        "on-primary-fixed": "#241a00",
+                        "primary-container": "#d4af37",
+                        "on-tertiary": "#432c01",
+                        "surface-container": "#201f20",
+                        "on-surface": "#e5e2e3",
+                        "tertiary-container": "#d2ad76",
+                        "inverse-primary": "#735c00",
+                        "on-primary-container": "#554300"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .glass-panel { background: rgba(32, 31, 32, 0.4); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(242, 202, 80, 0.1); }
+        .hero-gradient { background: linear-gradient(to bottom, rgba(19, 19, 20, 0) 0%, rgba(19, 19, 20, 1) 100%); }
+        .asymmetric-clip { clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}[type='text'],input:where(:not([type])),[type='email'],[type='url'],[type='password'],[type='number'],[type='date'],[type='datetime-local'],[type='month'],[type='search'],[type='tel'],[type='time'],[type='week'],[multiple],textarea,select{-webkit-appearance:none;appearance:none;background-color:#fff;border-color:#6b7280;border-width:1px;border-radius:0px;padding-top:0.5rem;padding-right:0.75rem;padding-bottom:0.5rem;padding-left:0.75rem;font-size:1rem;line-height:1.5rem;--tw-shadow:0 0 #0000;}[type='text']:focus, input:where(:not([type])):focus, [type='email']:focus, [type='url']:focus, [type='password']:focus, [type='number']:focus, [type='date']:focus, [type='datetime-local']:focus, [type='month']:focus, [type='search']:focus, [type='tel']:focus, [type='time']:focus, [type='week']:focus, [multiple]:focus, textarea:focus, select:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);border-color:#2563eb}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit,::-webkit-datetime-edit-year-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-meridiem-field{padding-top:0;padding-bottom:0}select{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");background-position:right 0.5rem center;background-repeat:no-repeat;background-size:1.5em 1.5em;padding-right:2.5rem;print-color-adjust:exact}[multiple],[size]:where(select:not([size="1"])){background-image:initial;background-position:initial;background-repeat:unset;background-size:initial;padding-right:0.75rem;print-color-adjust:unset}[type='checkbox'],[type='radio']{-webkit-appearance:none;appearance:none;padding:0;print-color-adjust:exact;display:inline-block;vertical-align:middle;background-origin:border-box;-webkit-user-select:none;user-select:none;flex-shrink:0;height:1rem;width:1rem;color:#2563eb;background-color:#fff;border-color:#6b7280;border-width:1px;--tw-shadow:0 0 #0000}[type='checkbox']{border-radius:0px}[type='radio']{border-radius:100%}[type='checkbox']:focus,[type='radio']:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow)}[type='checkbox']:checked,[type='radio']:checked{border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat}[type='checkbox']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='checkbox']:checked{-webkit-appearance:auto;appearance:auto}}[type='radio']:checked{background-image:url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");}@media (forced-colors: active) {[type='radio']:checked{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:checked:hover,[type='checkbox']:checked:focus,[type='radio']:checked:hover,[type='radio']:checked:focus{border-color:transparent;background-color:currentColor}[type='checkbox']:indeterminate{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3e%3cpath stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3e%3c/svg%3e");border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:center;background-repeat:no-repeat;}@media (forced-colors: active) {[type='checkbox']:indeterminate{-webkit-appearance:auto;appearance:auto}}[type='checkbox']:indeterminate:hover,[type='checkbox']:indeterminate:focus{border-color:transparent;background-color:currentColor}[type='file']{background:unset;border-color:inherit;border-width:0;border-radius:0;padding:0;font-size:unset;line-height:inherit}[type='file']:focus{outline:1px solid ButtonText;outline:1px auto -webkit-focus-ring-color}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.-bottom-12{bottom:-3rem}.-right-12{right:-3rem}.bottom-0{bottom:0px}.bottom-12{bottom:3rem}.left-1\/2{left:50%}.left-12{left:3rem}.top-0{top:0px}.top-1\/2{top:50%}.z-0{z-index:0}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-12{margin-bottom:3rem}.mb-20{margin-bottom:5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-1{margin-left:0.25rem}.mt-12{margin-top:3rem}.mt-20{margin-top:5rem}.mt-4{margin-top:1rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-24{height:6rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-64{height:16rem}.h-\[1000px\]{height:1000px}.h-\[1px\]{height:1px}.h-\[600px\]{height:600px}.h-\[700px\]{height:700px}.h-\[800px\]{height:800px}.h-full{height:100%}.h-screen{height:100vh}.w-12{width:3rem}.w-14{width:3.5rem}.w-24{width:6rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-64{width:16rem}.w-\[1px\]{width:1px}.w-\[800px\]{width:800px}.w-auto{width:auto}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.max-w-screen-2xl{max-width:1536px}.max-w-xs{max-width:20rem}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-rows-2{grid-template-rows:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0{gap:0px}.gap-12{gap:3rem}.gap-24{gap:6rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-10 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2.5rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[2rem\]{border-radius:2rem}.rounded-full{border-radius:0.75rem}.rounded-lg{border-radius:0.25rem}.rounded-xl{border-radius:0.5rem}.rounded-l-lg{border-top-left-radius:0.25rem;border-bottom-left-radius:0.25rem}.rounded-r-lg{border-top-right-radius:0.25rem;border-bottom-right-radius:0.25rem}.border{border-width:1px}.border-4{border-width:4px}.border-x{border-left-width:1px;border-right-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-none{border-style:none}.border-background{--tw-border-opacity:1;border-color:rgb(19 19 20 / var(--tw-border-opacity, 1))}.border-outline-variant\/10{border-color:rgb(77 70 53 / 0.1)}.border-outline-variant\/20{border-color:rgb(77 70 53 / 0.2)}.border-outline-variant\/30{border-color:rgb(77 70 53 / 0.3)}.border-primary\/10{border-color:rgb(242 202 80 / 0.1)}.border-primary\/20{border-color:rgb(242 202 80 / 0.2)}.border-yellow-500\/50{border-color:rgb(234 179 8 / 0.5)}.bg-background{--tw-bg-opacity:1;background-color:rgb(19 19 20 / var(--tw-bg-opacity, 1))}.bg-outline-variant{--tw-bg-opacity:1;background-color:rgb(77 70 53 / var(--tw-bg-opacity, 1))}.bg-outline-variant\/20{background-color:rgb(77 70 53 / 0.2)}.bg-primary{--tw-bg-opacity:1;background-color:rgb(242 202 80 / var(--tw-bg-opacity, 1))}.bg-primary\/10{background-color:rgb(242 202 80 / 0.1)}.bg-primary\/30{background-color:rgb(242 202 80 / 0.3)}.bg-primary\/5{background-color:rgb(242 202 80 / 0.05)}.bg-surface{--tw-bg-opacity:1;background-color:rgb(19 19 20 / var(--tw-bg-opacity, 1))}.bg-surface-container{--tw-bg-opacity:1;background-color:rgb(32 31 32 / var(--tw-bg-opacity, 1))}.bg-surface-container-highest{--tw-bg-opacity:1;background-color:rgb(53 52 54 / var(--tw-bg-opacity, 1))}.bg-surface-container-low{--tw-bg-opacity:1;background-color:rgb(28 27 28 / var(--tw-bg-opacity, 1))}.bg-surface-container-lowest{--tw-bg-opacity:1;background-color:rgb(14 14 15 / var(--tw-bg-opacity, 1))}.bg-transparent{background-color:transparent}.bg-white\/5{background-color:rgb(255 255 255 / 0.05)}.bg-yellow-500{--tw-bg-opacity:1;background-color:rgb(234 179 8 / var(--tw-bg-opacity, 1))}.bg-zinc-950{--tw-bg-opacity:1;background-color:rgb(9 9 11 / var(--tw-bg-opacity, 1))}.bg-zinc-950\/40{background-color:rgb(9 9 11 / 0.4)}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.from-background{--tw-gradient-from:#131314 var(--tw-gradient-from-position);--tw-gradient-to:rgb(19 19 20 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-background\/40{--tw-gradient-to:rgb(19 19 20 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(19 19 20 / 0.4) var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.fill-current{fill:currentColor}.object-cover{object-fit:cover}.p-10{padding:2.5rem}.p-12{padding:3rem}.p-4{padding:1rem}.px-12{padding-left:3rem;padding-right:3rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-32{padding-top:8rem;padding-bottom:8rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-1{padding-bottom:0.25rem}.pb-12{padding-bottom:3rem}.pt-24{padding-top:6rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.font-body{font-family:Manrope}.font-headline{font-family:Noto Serif}.font-label{font-family:Manrope}.font-serif{font-family:ui-serif, Georgia, Cambria, "Times New Roman", Times, serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-\[10px\]{font-size:10px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-light{font-weight:300}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-\[0\.2em\]{letter-spacing:0.2em}.tracking-\[0\.3em\]{letter-spacing:0.3em}.tracking-\[0\.4em\]{letter-spacing:0.4em}.tracking-tighter{letter-spacing:-0.05em}.tracking-wide{letter-spacing:0.025em}.tracking-widest{letter-spacing:0.1em}.text-on-background{--tw-text-opacity:1;color:rgb(229 226 227 / var(--tw-text-opacity, 1))}.text-on-primary{--tw-text-opacity:1;color:rgb(60 47 0 / var(--tw-text-opacity, 1))}.text-on-surface{--tw-text-opacity:1;color:rgb(229 226 227 / var(--tw-text-opacity, 1))}.text-on-surface-variant{--tw-text-opacity:1;color:rgb(208 197 175 / var(--tw-text-opacity, 1))}.text-outline{--tw-text-opacity:1;color:rgb(153 144 124 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(242 202 80 / var(--tw-text-opacity, 1))}.text-yellow-500{--tw-text-opacity:1;color:rgb(234 179 8 / var(--tw-text-opacity, 1))}.text-zinc-300{--tw-text-opacity:1;color:rgb(212 212 216 / var(--tw-text-opacity, 1))}.text-zinc-500{--tw-text-opacity:1;color:rgb(113 113 122 / var(--tw-text-opacity, 1))}.text-zinc-600{--tw-text-opacity:1;color:rgb(82 82 91 / var(--tw-text-opacity, 1))}.opacity-0{opacity:0}.opacity-80{opacity:0.8}.opacity-90{opacity:0.9}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_20px_50px_rgba\(212\2c 175\2c 55\2c 0\.08\)\]{--tw-shadow:0 20px 50px rgba(212,175,55,0.08);--tw-shadow-colored:0 20px 50px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.blur-\[120px\]{--tw-blur:blur(120px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.brightness-150{--tw-brightness:brightness(1.5);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.contrast-125{--tw-contrast:contrast(1.25);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.grayscale{--tw-grayscale:grayscale(100%);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-1000{transition-duration:1000ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.duration-700{transition-duration:700ms}.ease-in-out{transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1)}.selection\:bg-primary *::selection{--tw-bg-opacity:1;background-color:rgb(242 202 80 / var(--tw-bg-opacity, 1))}.selection\:text-on-primary *::selection{--tw-text-opacity:1;color:rgb(60 47 0 / var(--tw-text-opacity, 1))}.selection\:bg-primary::selection{--tw-bg-opacity:1;background-color:rgb(242 202 80 / var(--tw-bg-opacity, 1))}.selection\:text-on-primary::selection{--tw-text-opacity:1;color:rgb(60 47 0 / var(--tw-text-opacity, 1))}.placeholder\:text-outline\/40::placeholder{color:rgb(153 144 124 / 0.4)}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-primary:hover{--tw-border-opacity:1;border-color:rgb(242 202 80 / var(--tw-border-opacity, 1))}.hover\:bg-primary\/10:hover{background-color:rgb(242 202 80 / 0.1)}.hover\:bg-yellow-400:hover{--tw-bg-opacity:1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}.hover\:text-primary:hover{--tw-text-opacity:1;color:rgb(242 202 80 / var(--tw-text-opacity, 1))}.hover\:text-yellow-200:hover{--tw-text-opacity:1;color:rgb(254 240 138 / var(--tw-text-opacity, 1))}.hover\:text-zinc-200:hover{--tw-text-opacity:1;color:rgb(228 228 231 / var(--tw-text-opacity, 1))}.hover\:shadow-\[0_0_20px_rgba\(242\2c 202\2c 80\2c 0\.4\)\]:hover{--tw-shadow:0 0 20px rgba(242,202,80,0.4);--tw-shadow-colored:0 0 20px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-\[0_0_30px_rgba\(242\2c 202\2c 80\2c 0\.5\)\]:hover{--tw-shadow:0 0 30px rgba(242,202,80,0.5);--tw-shadow-colored:0 0 30px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-primary\/20:hover{--tw-shadow-color:rgb(242 202 80 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.hover\:grayscale-0:hover{--tw-grayscale:grayscale(0);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.focus\:border-primary\/50:focus{border-color:rgb(242 202 80 / 0.5)}.focus\:ring-1:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-primary\/50:focus{--tw-ring-color:rgb(242 202 80 / 0.5)}.focus\:ring-yellow-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(234 179 8 / var(--tw-ring-opacity, 1))}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group\/btn:hover .group-hover\/btn\:translate-x-2{--tw-translate-x:0.5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width: 768px){.md\:col-span-1{grid-column:span 1 / span 1}.md\:col-span-2{grid-column:span 2 / span 2}.md\:row-span-2{grid-row:span 2 / span 2}.md\:block{display:block}.md\:flex{display:flex}.md\:h-\[600px\]{height:600px}.md\:w-auto{width:auto}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}.md\:p-16{padding:4rem}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-6xl{font-size:3.75rem;line-height:1}.md\:text-8xl{font-size:6rem;line-height:1}.md\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 1024px){.lg\:flex{display:flex}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}</style></head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary" data-mode="connect">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-transparent backdrop-blur-xl bg-zinc-950/40 shadow-[0_20px_50px_rgba(212,175,55,0.08)]">
+<div class="flex justify-between items-center px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<a class="text-2xl font-serif tracking-tighter text-yellow-500" href="#">Dineloon</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-yellow-500 border-b border-yellow-500/50 pb-1 font-label text-xs tracking-widest uppercase" href="#experience">Experience</a>
+<a class="text-zinc-300 hover:text-yellow-200 transition-colors font-label text-xs tracking-widest uppercase" href="#about">About</a>
+<a class="text-zinc-300 hover:text-yellow-200 transition-colors font-label text-xs tracking-widest uppercase" href="#gallery">Gallery</a>
+</div>
+</div>
+<a href="#reservation" class="bg-primary text-on-primary px-8 py-3 rounded-full font-label text-xs tracking-widest uppercase font-bold hover:shadow-[0_0_20px_rgba(242,202,80,0.4)] transition-all ease-in-out duration-500 hover:scale-105 inline-block text-center">
+                Book Now
+            </a>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover scale-105" data-alt="home page wallpaper" src="Home Page Wallpaper.png">
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-5xl">
+<div class="mb-8 inline-block">
+<img class="h-24 w-auto mx-auto" data-alt="abstract minimalist luxury logo design with elegant golden geometric lines on a dark background" src="Dineloon LOGO.png">
+</div>
+<h1 class="font-headline text-5xl md:text-8xl italic text-on-surface tracking-tighter mb-6 leading-tight">
+                Where Dining Meets <span class="text-primary">The Sky</span>
+</h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-2xl mx-auto mb-12 font-light tracking-wide leading-relaxed">
+                Elevate your senses in Nuwara Eliya’s premier celestial destination. A symphony of high-altitude gastronomy and breathtaking mountain vistas.
+            </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<a href="#reservation" class="w-full md:w-auto bg-primary text-on-primary px-12 py-5 rounded-full font-label text-sm tracking-[0.2em] uppercase font-extrabold hover:shadow-[0_0_30px_rgba(242,202,80,0.5)] transition-all duration-500 hover:-translate-y-1 inline-block text-center">
+                    Book Now
+                </a>
+<a href="#experience" class="w-full md:w-auto border border-primary/20 bg-white/5 backdrop-blur-md text-primary px-12 py-5 rounded-full font-label text-sm tracking-[0.2em] uppercase font-bold hover:bg-primary/10 transition-all duration-500 inline-block text-center">
+                    Explore Experience
+                </a>
+</div>
+</div>
+<div class="absolute bottom-12 left-12 hidden lg:flex flex-col gap-4">
+<div class="h-[1px] w-24 bg-primary/30"></div>
+<p class="text-[10px] tracking-[0.4em] uppercase text-on-surface-variant vertical-text">Nuwara Eliya, Sri Lanka</p>
+</div>
+</header>
+<!-- About Section -->
+<section class="py-32 px-12 bg-surface" id="about">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div class="relative -mt-28 space-y-6">
+<div class="asymmetric-clip rounded-2xl overflow-hidden shadow-2xl">
+<img class="w-full h-[400px] object-cover hover:scale-105 transition-transform duration-700" data-alt="Dineloon Floor Plan" src="Dineloon Floor Plan.jpeg">
+</div>
+<div class="asymmetric-clip rounded-2xl overflow-hidden shadow-2xl">
+<img class="w-full h-[400px] object-cover hover:scale-105 transition-transform duration-700" data-alt="Decorated Pathway" src="Decorated Pathway.png">
+</div>
+</div>
+<div>
+<span class="text-primary font-label text-xs tracking-[0.3em] uppercase block mb-4">Our Narrative</span>
+<h2 class="font-headline text-4xl md:text-6xl text-on-surface mb-8 leading-tight">A Sanctuary in the Clouds</h2>
+<div class="space-y-6 text-on-surface-variant text-lg leading-relaxed font-light">
+<p>Dineloon was born from a singular vision: to merge the thrill of flight with the refinement of haute cuisine. Perched in the emerald highlands of Nuwara Eliya, our estate offers a dining experience that defies gravity.</p>
+<p>Whether you choose our architectural masterpiece—the Glass Restaurant—or prefer the intimacy of a private balloon basket, every moment is curated to be as unforgettable as the sunset over the Pidurutalagala mountains.</p>
+</div>
+<div class="mt-12 space-y-6 text-on-surface-variant text-lg leading-relaxed font-light">
+<h3 class="font-headline text-2xl text-primary">Vision</h3>
+<p>Our vision is to become a leading luxury dining and tourism destination in Sri Lanka, offering a unique experience where dining meets the sky. We aim to be recognized globally for creating unforgettable moments through our hot air balloon dining and glass restaurant concept in a beautiful natural environment.</p>
+<h3 class="font-headline text-2xl text-primary">Mission</h3>
+<p>Our mission is to provide a safe, high-quality, and memorable dining experience by combining exceptional food, outstanding service, and breathtaking views. We strive to create unique and romantic experiences for our customers while maintaining sustainability, innovation, and customer satisfaction in every aspect of our business.</p>
+</div>
+<div class="mt-12 flex items-center gap-8">
+<div class="text-center">
+<span class="block text-3xl font-headline text-primary">1,868m</span>
+<span class="text-[10px] uppercase tracking-widest text-outline">Altitude</span>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant"></div>
+<div class="text-center">
+<span class="block text-3xl font-headline text-primary">Michelin</span>
+<span class="text-[10px] uppercase tracking-widest text-outline">Standards</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-32 bg-surface-container-lowest overflow-hidden" id="experience">
+<div class="max-w-7xl mx-auto px-12 mb-20">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div>
+<span class="text-primary font-label text-xs tracking-[0.3em] uppercase block mb-4">Curated Moments</span>
+<h2 class="font-headline text-4xl md:text-6xl text-on-surface">The Experiences</h2>
+</div>
+<p class="max-w-md text-on-surface-variant font-light italic">Selection of three distinctive ways to immerse yourself in our celestial hospitality.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-0">
+<!-- Experience 1 -->
+<div class="group relative overflow-hidden h-[700px]">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Balloon Table setup" src="Balloon Table setup.png">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+<div class="absolute bottom-0 p-12 w-full">
+<h3 class="font-headline text-3xl text-on-surface mb-4">Balloon Dining Experience</h3>
+<p class="text-on-surface-variant text-sm mb-8 opacity-0 group-hover:opacity-100 transition-opacity duration-500 line-clamp-2">A private four-course meal served 2,000 feet above the valley floor with your personal butler.</p>
+<button type="button" data-learn-more="modal-balloon" class="flex items-center gap-4 text-primary font-label text-xs tracking-widest uppercase group/btn">
+                        Learn More 
+                        <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Experience 2 -->
+<div class="group relative overflow-hidden h-[700px] border-x border-outline-variant/10">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Glass Restaurant" src="Glass Restaurent.png">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+<div class="absolute bottom-0 p-12 w-full">
+<h3 class="font-headline text-3xl text-on-surface mb-4">Glass Restaurant Dining</h3>
+<p class="text-on-surface-variant text-sm mb-8 opacity-0 group-hover:opacity-100 transition-opacity duration-500 line-clamp-2">Panoramic floor-to-ceiling glass architecture offering 360-degree views of the mist-covered peaks.</p>
+<button type="button" data-learn-more="modal-glass" class="flex items-center gap-4 text-primary font-label text-xs tracking-widest uppercase group/btn">
+                        Learn More 
+                        <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Experience 3 -->
+<div class="group relative overflow-hidden h-[700px]">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Hot air balloon" src="Hot air balloon.jpeg">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+<div class="absolute bottom-0 p-12 w-full">
+<h3 class="font-headline text-3xl text-on-surface mb-4">Sunset Balloon Rides</h3>
+<p class="text-on-surface-variant text-sm mb-8 opacity-0 group-hover:opacity-100 transition-opacity duration-500 line-clamp-2">Traditional champagne flights during the golden hour, soaring above tea plantations and waterfalls.</p>
+<button type="button" data-learn-more="modal-sunset" class="flex items-center gap-4 text-primary font-label text-xs tracking-widest uppercase group/btn">
+                        Learn More 
+                        <span class="material-symbols-outlined text-sm group-hover/btn:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+
+<div data-modal id="modal-balloon" class="hidden fixed inset-0 z-50 overflow-auto bg-black/60 px-4 py-12">
+    <div class="mx-auto max-w-3xl rounded-3xl border border-outline-variant/20 bg-surface-container p-8 shadow-2xl">
+        <div class="flex items-start justify-between gap-6">
+            <div>
+                <h3 class="font-headline text-3xl text-on-surface mb-4">Balloon Dining Experience</h3>
+                <p class="text-on-surface-variant leading-relaxed">Experience luxury dining in a hot air balloon with scenic aerial views of Nuwara Eliya. This is our signature service combining fine dining, adventure, and romance.</p>
+            </div>
+            <button type="button" data-modal-close class="text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="mt-8 space-y-4 text-on-surface-variant">
+            <ul class="list-disc list-inside space-y-2">
+                <li>Premium dining in a balloon</li>
+                <li>Scenic views (mountains, lake)</li>
+                <li>Luxury setup</li>
+                <li>Safe and guided experience</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div data-modal id="modal-glass" class="hidden fixed inset-0 z-50 overflow-auto bg-black/60 px-4 py-12">
+    <div class="mx-auto max-w-3xl rounded-3xl border border-outline-variant/20 bg-surface-container p-8 shadow-2xl">
+        <div class="flex items-start justify-between gap-6">
+            <div>
+                <h3 class="font-headline text-3xl text-on-surface mb-4">Glass Restaurant Dining</h3>
+                <p class="text-on-surface-variant leading-relaxed">Enjoy breakfast, lunch, and high tea in a 360° glass restaurant with panoramic views. A relaxing and elegant indoor dining experience.</p>
+            </div>
+            <button type="button" data-modal-close class="text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="mt-8 space-y-4 text-on-surface-variant">
+            <ul class="list-disc list-inside space-y-2">
+                <li>Panoramic glass views</li>
+                <li>Breakfast, lunch, high tea</li>
+                <li>Comfortable luxury seating</li>
+                <li>Suitable for families and groups</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div data-modal id="modal-sunset" class="hidden fixed inset-0 z-50 overflow-auto bg-black/60 px-4 py-12">
+    <div class="mx-auto max-w-3xl rounded-3xl border border-outline-variant/20 bg-surface-container p-8 shadow-2xl">
+        <div class="flex items-start justify-between gap-6">
+            <div>
+                <h3 class="font-headline text-3xl text-on-surface mb-4">Sunset Balloon Rides</h3>
+                <p class="text-on-surface-variant leading-relaxed">Enjoy a peaceful and romantic sunset ride with stunning views of the landscape. Perfect for photography and special moments.</p>
+            </div>
+            <button type="button" data-modal-close class="text-on-surface-variant hover:text-on-surface transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="mt-8 space-y-4 text-on-surface-variant">
+            <ul class="list-disc list-inside space-y-2">
+                <li>Sunset sky views</li>
+                <li>Relaxing experience</li>
+                <li>Romantic atmosphere</li>
+                <li>Great for photos</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+</section>
+<!-- Gallery Bento Grid -->
+<section class="py-32 px-12 bg-surface" id="gallery">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<span class="text-primary font-label text-xs tracking-[0.3em] uppercase block mb-4">Visual Odyssey</span>
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface">Moments Captured</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[1000px] md:h-[600px]">
+<div class="md:col-span-2 md:row-span-2 rounded-2xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition duration-700" data-alt="dramatic wide shot of the balloon landing area in the highlands with mist rolling over green hills" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4m7trD3vvOneo_7cNJXAKD9aa5VaKJjbXbmyuVPamvQrrR4fQUMnUa4wh76MilEvz6kvqwVE5oNPac9BXVbaws5RVrDKeGl38N84dQd3CwgNllmpVF_68FpHZUiUDdwkfHziRC-ABFvL9m0DnxPwF4kCMFvHZV-z8VCGkD3AW9yJ5Il8frXj1iTcikhBzfczAB1VLAhBSL2anQ1zGH3KO2fkkQ5W6v9NmM_-RSXmFZTAK6jh1rh9VHSMkZvMYfpruYW1vidBFJ9M">
+</div>
+<div class="rounded-2xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition duration-700" data-alt="close up of fine dining dish with edible flowers and golden sauce on a black ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-nr2f5GDxhEW5gs04FNdyT3vtzr_1SyYm9iTjF7zUCcGFdj7GhbOjyVyCC1TF1CDjrqyzXiWMYWACIb2YNNpGh3ClB6-iYuJKl7GjE7jUY9RDpNCJvUEX4Z3yUWO_AvXe_E5YEhCaOHwwv7QRnQ-U_QIUn_Z9OBy_vKg65MbLZ5iREqBemq-0wPOhyej59Tggwsc7doTSGpyBu3U5VJu11Z0otGP8T_WSTsw278DTrqvxYN4BWxphNPnLMM4veixFi30VZn7mE0s">
+</div>
+<div class="rounded-2xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition duration-700" data-alt="luxury cocktail being poured with dry ice smoke effect in a crystal glass on a dark bar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfMvo9oS_flZQ4AAdsv1PiYeMnjweI2Q1JyqoPsOSsmahLfM5KgFeXmnDAvg_73-YrSVXly6x4S9TFz_2Tm1MQXo8i7H8ka7-SngXKh14P9KH65LdJ8B08c3sOeJyUyYxwmf7p3PmYvR2RrP-_5S8vsGqnt-goJbAkUoQqpfC46JxA9laTbz56eRWRLcaXQR2NaSaRYNrLq-cDXasX7fy0UadlD58RRg_tRc3NnhjwxRO1YIXAVpH2fm_XOCXfEqePdC5IOkLDUyQ">
+</div>
+<div class="md:col-span-2 rounded-2xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition duration-700" data-alt="a cluster of hot air balloons preparing for launch at dawn with orange burners glowing against a dark blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU-EciBDwWajlrn2O6Yts2rkXowqTxLk7k2AM7Q6EckQch5JP_tPgdi1Ca983_qE6DJOpXrMgvlb8AIDux6Bk6q9bj4WPii6Utn3wL2JQ7rmeyFlB1gSiDqOd4ObIs34Dmz2M11DfRpQRIN04-RxK-q7-URnkdN2_PGXkVzilXx7cJ8-ykanSs-NI0B-UnsNDPz1XIp9KyHaHHSneF7Jslo5PAUIfnS_x4ZWNFCcmYJsaa_G3sKkGbOPSr5DblEinf5_Sl102NnNo">
+</div>
+</div>
+</div>
+</section>
+<!-- Reservation Section -->
+<section id="reservation" class="py-32 bg-surface-container relative">
+<div class="max-w-4xl mx-auto px-12 relative z-10">
+<div class="glass-panel p-12 md:p-16 rounded-[2rem] shadow-2xl">
+<div class="text-center mb-12">
+<h2 class="font-headline text-4xl text-primary mb-4 italic">Secure Your Seat</h2>
+<p class="text-on-surface-variant font-light tracking-widest uppercase text-xs">Limited availability for exclusive bookings</p>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline ml-1">Full Name</label>
+<input class="w-full bg-white/5 border border-outline-variant/20 rounded-xl px-6 py-4 text-on-surface placeholder:text-outline/40 focus:ring-1 focus:ring-primary/50 focus:border-primary/50 outline-none transition-all" placeholder="Johnathan Doe" type="text">
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline ml-1">Email Address</label>
+<input class="w-full bg-white/5 border border-outline-variant/20 rounded-xl px-6 py-4 text-on-surface placeholder:text-outline/40 focus:ring-1 focus:ring-primary/50 focus:border-primary/50 outline-none transition-all" placeholder="john@celestial.com" type="email">
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline ml-1">Phone Number</label>
+<input class="w-full bg-white/5 border border-outline-variant/20 rounded-xl px-6 py-4 text-on-surface placeholder:text-outline/40 focus:ring-1 focus:ring-primary/50 focus:border-primary/50 outline-none transition-all" placeholder="+94 XX XXX XXXX" type="tel">
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline ml-1">Experience Type</label>
+<select class="w-full bg-surface-container-highest border border-outline-variant/20 rounded-xl px-6 py-4 text-on-surface focus:ring-1 focus:ring-primary/50 focus:border-primary/50 outline-none transition-all">
+<option>Balloon Dining</option>
+<option>Glass Restaurant</option>
+<option>Sunset Ride</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline ml-1">Date</label>
+<input class="w-full bg-white/5 border border-outline-variant/20 rounded-xl px-6 py-4 text-on-surface focus:ring-1 focus:ring-primary/50 focus:border-primary/50 outline-none transition-all" type="date">
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline ml-1">Time</label>
+<input class="w-full bg-white/5 border border-outline-variant/20 rounded-xl px-6 py-4 text-on-surface focus:ring-1 focus:ring-primary/50 focus:border-primary/50 outline-none transition-all" type="time">
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline ml-1">Guests</label>
+<input class="w-full bg-white/5 border border-outline-variant/20 rounded-xl px-6 py-4 text-on-surface focus:ring-1 focus:ring-primary/50 focus:border-primary/50 outline-none transition-all" max="10" min="1" placeholder="2" type="number">
+</div>
+</div>
+<div class="md:col-span-2 space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline ml-1">Special Requests</label>
+<textarea class="w-full bg-white/5 border border-outline-variant/20 rounded-xl px-6 py-4 text-on-surface placeholder:text-outline/40 focus:ring-1 focus:ring-primary/50 focus:border-primary/50 outline-none transition-all" placeholder="Dietary requirements or special occasions..." rows="3"></textarea>
+</div>
+<button class="md:col-span-2 bg-primary text-on-primary py-5 rounded-full font-label text-sm tracking-[0.3em] uppercase font-extrabold shadow-xl hover:shadow-primary/20 transition-all duration-500 mt-4 active:scale-95">
+                        Reserve Now
+                    </button>
+</form>
+</div>
+</div>
+<!-- Background decorative element -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px] pointer-events-none"></div>
+</section>
+<!-- Testimonials -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-12">
+<div class="text-center mb-20">
+<span class="text-primary font-label text-xs tracking-[0.3em] uppercase block mb-4">Guest Perspectives</span>
+<h2 class="font-headline text-4xl text-on-surface">The Celestial Word</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Review 1 -->
+<div class="surface-container-low p-10 rounded-2xl relative">
+<div class="flex text-primary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic font-light mb-8 leading-relaxed">"The transition from ground to sky while sipping vintage champagne was seamless. Nuwara Eliya looks like a dream from the balloon dining suite."</p>
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-full bg-outline-variant/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-outline">person</span>
+</div>
+<div>
+<span class="block text-sm font-bold text-on-surface">Elena Rossi</span>
+<span class="text-[10px] uppercase tracking-widest text-outline">Italy</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="surface-container-low p-10 rounded-2xl relative scale-105 border border-primary/10">
+<div class="flex text-primary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic font-light mb-8 leading-relaxed">"Undoubtedly the most architectural dining space in Sri Lanka. The Glass Restaurant captures the twilight magic perfectly."</p>
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-full bg-outline-variant/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-outline">person</span>
+</div>
+<div>
+<span class="block text-sm font-bold text-on-surface">Aravind Silva</span>
+<span class="text-[10px] uppercase tracking-widest text-outline">Sri Lanka</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="surface-container-low p-10 rounded-2xl relative">
+<div class="flex text-primary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic font-light mb-8 leading-relaxed">"A masterclass in luxury. From the private chauffeur to the sunrise balloon landing with a full gourmet breakfast—perfection."</p>
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-full bg-outline-variant/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-outline">person</span>
+</div>
+<div>
+<span class="block text-sm font-bold text-on-surface">Marcus Thorne</span>
+<span class="text-[10px] uppercase tracking-widest text-outline">United Kingdom</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Map Section -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-12 grid grid-cols-1 lg:grid-cols-2 gap-24 items-start">
+<div>
+<span class="text-primary font-label text-xs tracking-[0.3em] uppercase block mb-4">Inquiries</span>
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface mb-12">Connect With Us</h2>
+<div class="space-y-10">
+<div class="flex gap-6">
+<div class="h-14 w-14 bg-surface-container-highest rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<span class="block font-label text-[10px] uppercase tracking-widest text-outline mb-1">Estate Location</span>
+<p class="text-on-surface text-lg">Nuwara Eliya<br>Central Province, Sri Lanka</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="h-14 w-14 bg-surface-container-highest rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div class="">
+<span class="block font-label text-[10px] uppercase tracking-widest text-outline mb-1">Reservations Line</span>
+<p class="text-on-surface text-lg">+94 (78) 808 8485</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="h-14 w-14 bg-surface-container-highest rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<span class="block font-label text-[10px] uppercase tracking-widest text-outline mb-1">Direct Email</span>
+<p class="text-on-surface text-lg">dineloon1@gmail.com</p>
+</div>
+</div>
+<div class="pt-8 flex gap-4">
+<a class="h-12 w-12 rounded-full border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-all duration-300" href="https://www.instagram.com/dineloon_lk?igsh=MTh2czhtOGVpOGRxbg==" target="_blank" rel="noopener noreferrer">
+<svg class="h-5 w-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="h-12 w-12 rounded-full border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-all duration-300" href="https://www.facebook.com/share/1CEVBhzct2/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+<svg class="h-5 w-5 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+</a>
+<a class="h-12 w-12 rounded-full border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-all duration-300" href="https://www.tiktok.com/@dineloon?_r=1&_t=ZS-9575xLNgUab" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+<img class="h-5 w-5" src="Tiktok logo.jpeg" alt="TikTok">
+</a>
+</div>
+</div>
+</div>
+<div class="h-[600px] w-full rounded-3xl overflow-hidden shadow-2xl relative grayscale opacity-80 hover:grayscale-0 transition-all duration-700">
+<div class="absolute inset-0 bg-primary/10 pointer-events-none"></div>
+<img class="w-full h-full object-cover" data-alt="stylized satellite map view of Nuwara Eliya mountain range with custom golden pins for resort location" data-location="Nuwara Eliya" src="Location Picture.png">
+
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-zinc-950 w-full pt-24 pb-12 tonal-layering-surface-container-low border-t border-outline-variant/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-7xl mx-auto text-left">
+<div class="md:col-span-1">
+<div class="text-3xl font-serif text-yellow-500 mb-4">Dineloon</div>
+<p class="font-body text-sm leading-relaxed text-zinc-500 max-w-xs">Elevating hospitality to new altitudes. Discover the peak of luxury in the heart of Sri Lanka.</p>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-headline text-lg text-yellow-500 mb-6">Explore</h4>
+<ul class="space-y-4">
+<li><a class="text-zinc-500 hover:text-zinc-200 transition-colors font-body text-sm" href="#">Experience</a></li>
+<li><a class="text-zinc-500 hover:text-zinc-200 transition-colors font-body text-sm" href="#">About</a></li>
+<li><a class="text-zinc-500 hover:text-zinc-200 transition-colors font-body text-sm" href="#">Gallery</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-headline text-lg text-yellow-500 mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="text-zinc-500 hover:text-zinc-200 transition-colors font-body text-sm" href="#">Privacy Policy</a></li>
+<li><a class="text-zinc-500 hover:text-zinc-200 transition-colors font-body text-sm" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-headline text-lg text-yellow-500 mb-6">Newsletter</h4>
+<p class="text-zinc-500 text-sm mb-4">Join our inner circle for exclusive updates.</p>
+<div class="flex">
+<input class="bg-surface-container border-none rounded-l-lg text-sm px-4 w-full focus:ring-1 focus:ring-yellow-500" placeholder="Email Address" type="email">
+<button class="bg-yellow-500 text-on-primary px-4 py-2 rounded-r-lg hover:bg-yellow-400 transition-colors">
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-12 mt-20 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-zinc-500 font-body text-[10px] tracking-widest uppercase">© 2024 Dineloon. Where Dining Meets The Sky.</p>
+<div class="flex items-center gap-8">
+<span class="text-[10px] tracking-widest uppercase text-zinc-600">Premium Highland Estate</span>
+<span class="text-[10px] tracking-widest uppercase text-zinc-600">Nuwara Eliya</span>
+</div>
+</div>
+</footer>
+<script>
+    const modalButtons = document.querySelectorAll('[data-learn-more]');
+    const modals = document.querySelectorAll('[data-modal]');
+    const closeButtons = document.querySelectorAll('[data-modal-close]');
+
+    modalButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const target = document.getElementById(button.dataset.learnMore);
+            if (target) target.classList.remove('hidden');
+        });
+    });
+
+    closeButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const modal = button.closest('[data-modal]');
+            if (modal) modal.classList.add('hidden');
+        });
+    });
+
+    modals.forEach(modal => {
+        modal.addEventListener('click', event => {
+            if (event.target === modal) modal.classList.add('hidden');
+        });
+    });
+
+    window.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+            modals.forEach(modal => modal.classList.add('hidden'));
+        }
+    });
+</script>
+</body></html>
